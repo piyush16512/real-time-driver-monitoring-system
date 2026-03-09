@@ -25,8 +25,6 @@ D:\Project\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-Note: On Windows installing `dlib` can require Visual C++ build tools. If installation fails, you may skip dlib — the system will still run using MediaPipe + YOLO.
-
 3. Download mediapipe task models:
 
 ```powershell
@@ -63,10 +61,3 @@ Performance tips
 - Use `yolov8n.pt` for real-time on CPU. If you have a GPU, configure Ultralytics to use it.
 - Reduce input resolution (e.g., 640) for faster inference.
 - Use cooldowns to avoid repeated alarms.
-
-If you want, I can now:
-- Install `ultralytics` and test `monitor.py` here (needs internet and packages), or
-- Run the monitor with your webcam (requires permissions), or
-- Help fine-tune thresholds and visuals.
-
-Which next step would you like?
